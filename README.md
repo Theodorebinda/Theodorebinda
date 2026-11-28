@@ -24,10 +24,10 @@
 
 ## Citation du jour
 <!--START_QUOTE-->
-<!--DAILY_COMMIT_RUNS:2026-11-28|15_19_*_*_*,15_7_*_*_*-->
-Jour 1067 💻 - 28 novembre 2026
+<!--DAILY_COMMIT_RUNS:2026-11-28|15_19_*_*_*,15_7_*_*_*,15_13_*_*_*-->
+Jour 1068 🌞 - 28 novembre 2026
 
-💬 "Chaque ligne écrite est un pas de plus vers la solution."
+💬 "Les grands projets avancent grâce aux petits pas répétés."
 <!--END_QUOTE-->
 
 
