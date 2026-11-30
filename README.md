@@ -24,10 +24,10 @@
 
 ## Citation du jour
 <!--START_QUOTE-->
-<!--DAILY_COMMIT_RUNS:2026-11-30|15_19_*_*_*-->
-Jour 1072 🔥 - 30 novembre 2026
+<!--DAILY_COMMIT_RUNS:2026-11-30|15_19_*_*_*,15_7_*_*_*-->
+Jour 1073 🌞 - 30 novembre 2026
 
-💬 "La constance donne de la force aux bonnes habitudes."
+💬 "Chaque ligne écrite est un pas de plus vers la solution."
 <!--END_QUOTE-->
 
 
