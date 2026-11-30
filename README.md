@@ -24,10 +24,10 @@
 
 ## Citation du jour
 <!--START_QUOTE-->
-<!--DAILY_COMMIT_RUNS:2026-11-29|15_19_*_*_*,15_7_*_*_*,15_13_*_*_*-->
-Jour 1071 🎉 - 29 novembre 2026
+<!--DAILY_COMMIT_RUNS:2026-11-30|15_19_*_*_*-->
+Jour 1072 🔥 - 30 novembre 2026
 
-💬 "Aujourd'hui est une nouvelle occasion de progresser."
+💬 "La constance donne de la force aux bonnes habitudes."
 <!--END_QUOTE-->
 
 
