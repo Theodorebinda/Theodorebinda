@@ -24,10 +24,10 @@
 
 ## Citation du jour
 <!--START_QUOTE-->
-<!--DAILY_COMMIT_RUNS:2026-12-01|15_13_*_*_*,15_19_*_*_*-->
-Jour 1075 🚀 - 1 décembre 2026
+<!--DAILY_COMMIT_RUNS:2026-12-02|15_7_*_*_*-->
+Jour 1076 🌞 - 2 décembre 2026
 
-💬 "Apprendre, essayer, ajuster, puis recommencer."
+💬 "Chaque ligne écrite est un pas de plus vers la solution."
 <!--END_QUOTE-->
 
 
