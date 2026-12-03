@@ -24,10 +24,10 @@
 
 ## Citation du jour
 <!--START_QUOTE-->
-<!--DAILY_COMMIT_RUNS:2026-12-02|15_7_*_*_*,15_13_*_*_*,15_19_*_*_*-->
-Jour 1078 🔥 - 2 décembre 2026
+<!--DAILY_COMMIT_RUNS:2026-12-03|15_7_*_*_*-->
+Jour 1079 🎉 - 3 décembre 2026
 
-💬 "La constance donne de la force aux bonnes habitudes."
+💬 "Apprendre, essayer, ajuster, puis recommencer."
 <!--END_QUOTE-->
 
 
