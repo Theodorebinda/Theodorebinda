@@ -24,10 +24,10 @@
 
 ## Citation du jour
 <!--START_QUOTE-->
-<!--DAILY_COMMIT_RUNS:2026-12-07|15_19_*_*_*,15_7_*_*_*-->
-Jour 1091 🧠 - 7 décembre 2026
+<!--DAILY_COMMIT_RUNS:2026-12-08|15_13_*_*_*-->
+Jour 1092 🔥 - 8 décembre 2026
 
-💬 "Un petit progrès chaque jour construit de grands résultats."
+💬 "La constance donne de la force aux bonnes habitudes."
 <!--END_QUOTE-->
 
 
