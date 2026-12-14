@@ -24,10 +24,10 @@
 
 ## Citation du jour
 <!--START_QUOTE-->
-<!--DAILY_COMMIT_RUNS:2026-12-13|15_7_*_*_*,15_13_*_*_*,15_19_*_*_*-->
-Jour 1108 🎉 - 13 décembre 2026
+<!--DAILY_COMMIT_RUNS:2026-12-14|15_13_*_*_*-->
+Jour 1109 📚 - 14 décembre 2026
 
-💬 "Aujourd'hui est une nouvelle occasion de progresser."
+💬 "La régularité transforme les idées en réalisations."
 <!--END_QUOTE-->
 
 
