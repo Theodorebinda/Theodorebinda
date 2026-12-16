@@ -24,10 +24,10 @@
 
 ## Citation du jour
 <!--START_QUOTE-->
-<!--DAILY_COMMIT_RUNS:2026-12-16|15_7_*_*_*-->
-Jour 1114 🧠 - 16 décembre 2026
+<!--DAILY_COMMIT_RUNS:2026-12-16|15_7_*_*_*,15_13_*_*_*-->
+Jour 1115 🚀 - 16 décembre 2026
 
-💬 "Un petit progrès chaque jour construit de grands résultats."
+💬 "Apprendre, essayer, ajuster, puis recommencer."
 <!--END_QUOTE-->
 
 
