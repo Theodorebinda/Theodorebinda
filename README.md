@@ -24,10 +24,10 @@
 
 ## Citation du jour
 <!--START_QUOTE-->
-<!--DAILY_COMMIT_RUNS:2026-12-16|15_7_*_*_*,15_13_*_*_*,15_19_*_*_*-->
-Jour 1116 💡 - 16 décembre 2026
+<!--DAILY_COMMIT_RUNS:2026-12-17|15_19_*_*_*-->
+Jour 1117 🧠 - 17 décembre 2026
 
-💬 "Chaque ligne écrite est un pas de plus vers la solution."
+💬 "Apprendre, essayer, ajuster, puis recommencer."
 <!--END_QUOTE-->
 
 
