@@ -24,10 +24,10 @@
 
 ## Citation du jour
 <!--START_QUOTE-->
-<!--DAILY_COMMIT_RUNS:2026-12-26|15_19_*_*_*-->
-Jour 1143 🧠 - 26 décembre 2026
+<!--DAILY_COMMIT_RUNS:2026-12-26|15_19_*_*_*,15_7_*_*_*-->
+Jour 1144 🌍 - 26 décembre 2026
 
-💬 "Apprendre, essayer, ajuster, puis recommencer."
+💬 "La régularité transforme les idées en réalisations."
 <!--END_QUOTE-->
 
 
