@@ -24,10 +24,10 @@
 
 ## Citation du jour
 <!--START_QUOTE-->
-<!--DAILY_COMMIT_RUNS:2026-12-28|15_7_*_*_*-->
-Jour 1149 ☕ - 28 décembre 2026
+<!--DAILY_COMMIT_RUNS:2026-12-29|15_13_*_*_*-->
+Jour 1150 ✨ - 29 décembre 2026
 
-💬 "Apprendre, essayer, ajuster, puis recommencer."
+💬 "Un petit progrès chaque jour construit de grands résultats."
 <!--END_QUOTE-->
 
 
