@@ -24,10 +24,10 @@
 
 ## Citation du jour
 <!--START_QUOTE-->
-<!--DAILY_COMMIT_RUNS:2026-12-29|15_13_*_*_*,15_19_*_*_*-->
-Jour 1151 ☕ - 29 décembre 2026
+<!--DAILY_COMMIT_RUNS:2026-12-29|15_13_*_*_*,15_19_*_*_*,15_7_*_*_*-->
+Jour 1152 📚 - 29 décembre 2026
 
-💬 "Aujourd'hui est une nouvelle occasion de progresser."
+💬 "La constance donne de la force aux bonnes habitudes."
 <!--END_QUOTE-->
 
 
